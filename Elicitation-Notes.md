@@ -28,3 +28,4 @@ Use case 2: Personalized recommendations
 ## Identifying stakeholders
 define the project scope, identify all the people and organizations that are involved or have an interest in the project,  identify their roles and responsibilities in the project,  prioritize them based on their level of influence and interest in the project, keep them informed about project progress, soliciting feedback and input, and addressing their concerns and issues as they arise.
 ## Sources 
+Documentation, Legacy systems, Standards and regulations, Market research, Prototyping, Brainstorming, Interviews, Surveys, Focus groups
